@@ -20,7 +20,7 @@ Portfólio profissional com tema dark retro-futurista, jogo de nave integrado e 
 ## 🚀 Rodando localmente
 
 ```bash
-git clone https://github.com/owlboy13/portfolio.git
+git clone https://github.com/owlboy13/meu-portfolio.git
 cd portfolio
 # Abrir index.html no navegador — sem build, sem dependências
 ```
